@@ -1,4 +1,4 @@
-const CACHE_NAME = 'ttm-ed-care-pwa-v2';
+const CACHE_NAME = 'ttm-ed-care-pwa-v3';
 const ASSETS_TO_CACHE = [
   './',
   './index.html',
